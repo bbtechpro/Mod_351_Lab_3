@@ -55,3 +55,79 @@ This task is for exploration and will not be heavily graded; it is to encourage 
 
 Submission
 Submit each script (grade_checker.py, even_sum.py, list_operations.py, bubble_sort_demo.py, and optionally logic_bits.py) via a link to a single GitHub repository containing all the files. Provide outputs for each where applicable (especially for the bubble sort, include the printed progress of sorting). Ensure your code is commented to explain key parts of your logic, especially for the bubble sort algorithm.
+
+Output results:
+grade_checker.py
+
+Enter your numeric grade (0-100): 99
+Your grade is: A
+Congratulations! You passed!
+
+Enter your numeric grade (0-100): 88
+Your grade is: B
+Congratulations! You passed!
+
+Enter your numeric grade (0-100): 77
+Your grade is: C
+Congratulations! You passed!
+
+Enter your numeric grade (0-100): 66
+Your grade is: D
+Keep trying! You can improve your grade!
+
+Enter your numeric grade (0-100): 55
+Your grade is: F
+Keep trying! You can improve your grade!
+
+even_sum.py
+
+Using the for loop:
+The sum of even numbers from 1 to 50 is 650 .
+
+Using the while loop:
+The sum of even numbers from 1 to 50 is 650 .
+
+Both loops produce the same result!
+
+I find the for loop clearer for this assignment because it automatically iterates through the numbers 1 to 50. The while loop requires manually initializing and incrementing the counter.
+
+list_operations.py
+Original list: [45, 12, 89, 23, 56, 34]
+Sorted list using sorted(): [12, 23, 34, 45, 56, 89]
+Original list remains unchanged: [45, 12, 89, 23, 56, 34]
+List after using sort(): [12, 23, 34, 45, 56, 89]
+List after adding 75: [12, 23, 34, 45, 56, 89, 75]
+List after removing 45: [12, 23, 34, 56, 89, 75]
+Reversed list: [75, 89, 56, 34, 23, 12]
+
+bubble_sort_demo.py
+Original list: [64, 25, 12, 22, 11]
+After pass 1 : [25, 12, 22, 11, 64]
+After pass 2 : [12, 22, 11, 25, 64]
+After pass 3 : [12, 11, 22, 25, 64]
+After pass 4 : [11, 12, 22, 25, 64]
+Final sorted list: [11, 12, 22, 25, 64]
+
+logic_bits.py
+Enter the second boolean value (True/False): False
+
+Logical Operators:
+AND: False
+OR: True
+NOT first value: False
+NOT second value: True
+
+Bitwise Operators:
+First number: 5 Binary: 0b101
+Second number: 3 Binary: 0b11
+
+AND (&): 0b1
+OR (|): 0b111
+XOR (^): 0b110
+NOT (~) first number: -0b110
+Left Shift (<<): 0b1010
+Right Shift (>>): 0b10
+
+Using the numbers 5 and 3:
+- 5 in binary = 101
+- 3 in binary = 011
